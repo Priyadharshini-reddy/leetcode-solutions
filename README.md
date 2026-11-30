@@ -47,6 +47,7 @@
 | [0994-rotting-oranges](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1472-design-browser-history](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1472-design-browser-history/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -72,6 +73,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0721-accounts-merge](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0881-boats-to-save-people/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -119,6 +121,7 @@
 | [0752-open-the-lock](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1171-remove-zero-sum-consecutive-nodes-from-linked-list/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -200,6 +203,7 @@
 | [0814-binary-tree-pruning](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0814-binary-tree-pruning/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Binary Tree
@@ -274,6 +278,7 @@
 | [0909-snakes-and-ladders](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0994-rotting-oranges](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -290,6 +295,7 @@
 | [0752-open-the-lock](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0752-open-the-lock/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -434,6 +440,7 @@
 | [0684-redundant-connection](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
