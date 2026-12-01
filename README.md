@@ -50,6 +50,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1472-design-browser-history](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1472-design-browser-history/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -447,6 +448,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -457,6 +459,7 @@
 | [0841-keys-and-rooms](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Bidirectional Search
 | Problem Name | Difficulty |
@@ -475,4 +478,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
