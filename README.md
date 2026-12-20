@@ -8,6 +8,7 @@
 | [0062-unique-paths](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0357-count-numbers-with-unique-digits](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -96,6 +97,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0322-coin-change/) | Medium |
 | [0337-house-robber-iii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0337-house-robber-iii/) | Medium |
+| [0357-count-numbers-with-unique-digits](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0518-coin-change-ii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0518-coin-change-ii/) | Medium |
 | [0542-01-matrix](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0542-01-matrix/) | Medium |
@@ -155,6 +157,7 @@
 | [0090-subsets-ii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0090-subsets-ii/) | Medium |
 | [0113-path-sum-ii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0113-path-sum-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0216-combination-sum-iii/) | Medium |
+| [0357-count-numbers-with-unique-digits](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
