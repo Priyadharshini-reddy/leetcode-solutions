@@ -39,6 +39,7 @@
 | [0542-01-matrix](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0542-01-matrix/) | Medium |
 | [0695-max-area-of-island](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0721-accounts-merge](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [0735-asteroid-collision](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0740-delete-and-earn](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0752-open-the-lock](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0752-open-the-lock/) | Medium |
@@ -341,6 +342,7 @@
 | [0388-longest-absolute-file-path](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0388-longest-absolute-file-path/) | Medium |
 | [0402-remove-k-digits](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0735-asteroid-collision](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
@@ -548,4 +550,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0474-ones-and-zeroes](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0474-ones-and-zeroes/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0735-asteroid-collision](https://github.com/Priyadharshini-reddy/leetcode-solutions/tree/main/0735-asteroid-collision/) | Medium |
 <!---LeetCode Topics End-->
